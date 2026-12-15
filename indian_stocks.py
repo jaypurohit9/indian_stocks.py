@@ -3,7 +3,7 @@ import streamlit as st
 import yfinance as yf
 from crewai import Agent, Task, Crew, Process, LLM
 from crewai.tools import tool
-
+print("hello");
 # 1. STREAMLIT UI CONFIGURATION
 st.set_page_config(page_title="Dalal Street AI Analyst", page_icon="📈", layout="wide")
 
@@ -50,7 +50,7 @@ if st.button("🚀 Run Market Analysis", type="primary"):
                     model="gemini/gemini-2.5-flash",
                     api_key=user_api_key
                 )
-print("hello")
+                
                 # Initialize Agent
                 stock_expert = Agent(
                     role="NSE Technical Stock Analyst",
