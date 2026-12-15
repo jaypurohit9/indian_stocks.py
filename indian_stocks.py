@@ -11,7 +11,7 @@ st.title("📈 Dalal Street AI Technical Analyst")
 st.caption("A Generative AI-powered companion for Nifty 50 short-term breakout analysis.")
 
 # Sidebar for configuration (Product focus: security and cost management)
-st.sidebar.headr("🔑 Authentication & Settings")
+st.sidebar.header("🔑 Authentication & Settings")
 user_api_key = st.sidebar.text_input("Enter Gemini API Key", type="password", help="Your key stays safe in your local browser session.")
 
 # 2. DEFINE THE LIVE DATA TOOL
@@ -19,7 +19,7 @@ user_api_key = st.sidebar.text_input("Enter Gemini API Key", type="password", he
 def fetch_stock_data(ticker: str) -> str:
     """Fetches the last 5 days of stock price history for a given Indian stock ticker (e.g., 'RELIANCE.NS')."""
     try:
-        stock = yf.Ticker(ticker)
+       
         hist = stock.history(period="5d")
         if hist.empty:
             return f"No data found for {ticker}."
