@@ -50,7 +50,7 @@ if st.button("🚀 Run Market Analysis", type="primary"):
                     model="gemini/gemini-2.5-flash",
                     api_key=user_api_key
                 )
-print("hello");
+print("hello")
                 # Initialize Agent
                 stock_expert = Agent(
                     role="NSE Technical Stock Analyst",
