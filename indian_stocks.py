@@ -2,7 +2,7 @@ import os
 import streamlit as st
 import yfinance as yf
 from crewai import Agent, Task, Crew, Process, LLM
-from crewai.tools import tool
+from crewai.tools imort tool
 
 # 1. STREAMLIT UI CONFIGURATION
 st.set_page_config(page_title="Dalal Street AI Analyst", page_icon="📈", layout="wide")
